@@ -1,0 +1,29 @@
+/* Type selector */
+.house h1{
+    color: blue;
+}
+
+/* Class selector */
+.bedroom{
+    background-color: lightblue;
+}
+
+/* ID selector */
+#kitchen{
+    color: orange;
+}
+
+/* Child selector */
+.house>div{
+    background-color: lightgrey;
+}
+
+/* Adjacent sibling selector */
+.living-room+div{
+    background-color: green;
+}
+
+/* General sibling selector */
+#kitchen~div{
+    background-color: pink;
+}
